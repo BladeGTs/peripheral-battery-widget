@@ -1,0 +1,17 @@
+{
+  "KPlugin": {
+    "Id": "local.peripheral.battery",
+    "Name": "Заряд периферии",
+    "Description": "🖱 Заряд G502 X LIGHTSPEED и 🎧 PRO X 2 LIGHTSPEED",
+    "Icon": "battery",
+    "Version": "0.2.0",
+    "License": "GPL-2.0-or-later",
+    "Category": "System Information",
+    "Authors": [{"Name": "Peripheral Battery contributors"}],
+    "EnabledByDefault": true
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API": "declarativeappletscript",
+  "X-Plasma-MainScript": "ui/main.qml",
+  "X-Plasma-API-Minimum-Version": "5.27"
+}
